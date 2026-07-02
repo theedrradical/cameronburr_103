@@ -1,0 +1,33 @@
+body {
+    color: rgb(246, 156, 249);
+    background-color: rgb(202, 255, 255);
+    font-family: monospace;
+}
+header {
+  background-color: rgb(161, 14, 228);
+  color: rgb(254, 218, 255);
+  text-align: center;
+}
+h1 {
+  font-size: 3em;
+}
+h2 {
+  font-size: 2em;
+}
+nav >ul {
+    line-height: 1em;
+  padding-left: 5em;
+}
+section {
+  background-color: rgb(246, 156, 249);
+  color: rgb(202, 255, 255);
+  padding: 1em;
+  margin: 1em;
+  width: 50%;
+  border-radius: 1em;
+}
+footer {
+  background-color: rgb(161, 14, 228);
+  color: rgb(254, 218, 255);
+  text-align: center;
+}
